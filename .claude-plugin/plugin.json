@@ -1,0 +1,26 @@
+{
+  "name": "jobrona",
+  "displayName": "Jobrona",
+  "version": "1.2.2",
+  "description": "Search 8M+ live jobs across direct company ATS boards, match resumes, benchmark salaries, and manage job applications via Jobrona's remote MCP server.",
+  "author": {
+    "name": "lightsmite",
+    "url": "https://github.com/lightsmite"
+  },
+  "homepage": "https://jobrona.com/",
+  "repository": "https://github.com/lightsmite/jobrona-plugin",
+  "license": "MIT",
+  "keywords": [
+    "jobs",
+    "career",
+    "hiring",
+    "resume",
+    "salary",
+    "ats",
+    "mcp"
+  ],
+  "documentationUrl": "https://app.jobrona.com/chatgpt-claude",
+  "supportUrl": "https://jobrona.com/support",
+  "privacyPolicyUrl": "https://jobrona.com/privacy",
+  "termsOfServiceUrl": "https://jobrona.com/terms"
+}
