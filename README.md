@@ -10,6 +10,6 @@ Official Claude plugin bundle for [Jobrona](https://jobrona.com/) — search 8M+
 ## Documentation & Policies
 
 - Guide: https://app.jobrona.com/chatgpt-claude
-- Privacy Policy: https://jobrona.com/privacy
-- Terms of Service: https://jobrona.com/terms
-- Support: https://jobrona.com/support
+- Privacy Policy: https://app.jobrona.com/legal/privacy
+- Terms of Service: https://app.jobrona.com/legal/terms
+- Support: https://app.jobrona.com/contact
