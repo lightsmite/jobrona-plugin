@@ -22,5 +22,6 @@
   "documentationUrl": "https://app.jobrona.com/chatgpt-claude",
   "supportUrl": "https://app.jobrona.com/contact",
   "privacyPolicyUrl": "https://app.jobrona.com/legal/privacy",
-  "termsOfServiceUrl": "https://app.jobrona.com/legal/terms"
+  "termsOfServiceUrl": "https://app.jobrona.com/legal/terms",
+  "icon": "./.claude-plugin/icon.png"
 }
