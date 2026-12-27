@@ -1,0 +1,23 @@
+{
+  "name": "jobrona",
+  "description": "Jobrona: search 8M+ live jobs, match resumes, check salary benchmarks, and manage job applications.",
+  "owner": {
+    "name": "lightsmite",
+    "url": "https://github.com/lightsmite"
+  },
+  "plugins": [
+    {
+      "name": "jobrona",
+      "source": "./",
+      "description": "Search live jobs across direct company ATS boards, match a resume, benchmark salaries, and queue applications with explicit user approval.",
+      "category": "productivity",
+      "tags": [
+        "jobs",
+        "career",
+        "resume",
+        "salary",
+        "mcp"
+      ]
+    }
+  ]
+}
