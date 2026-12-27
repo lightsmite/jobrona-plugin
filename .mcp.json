@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "jobrona": {
+      "type": "http",
+      "url": "https://app.jobrona.com/mcp"
+    }
+  }
+}
